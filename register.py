@@ -3,7 +3,7 @@ history = {}
 def register_sale():
     product = input("Product name: ")
     price = input("Product price: ")
-    while not price.replace(".", "", 1).isdigit():
+    while not price.isdigit():
         print("Only numbers are allowed")
         price = input("Product price: ")
 
